@@ -1,0 +1,81 @@
+/* Más Kilos: estilos de la página de inicio y de la política de privacidad. Sin letras ni archivos de otros sitios. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0d10);--ink:light-dark(#0b0d10,#f2f4f7);--soft:light-dark(#4a515b,#a3acb9);--line:light-dark(#d9dde2,#2a3038);--link:light-dark(#3f660c,#c6f432);--lime:#c6f432;--black:#0b0d10}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+a{color:var(--link)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+.w{max-width:1120px;margin:auto;padding-inline:20px}
+
+/* Franja verde de arriba */
+.top{background:var(--lime);color:var(--black)}
+.top a{color:inherit}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+nav a{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:500}
+nav .brand{font-weight:800;font-size:20px;text-decoration:none}
+nav img{width:36px;height:36px;border-radius:9px;border:2px solid var(--black)}
+.top h1{font-size:clamp(36px,6vw,60px);font-weight:800}
+
+/* Inicio */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:end;padding-top:32px}
+.hero .txt{align-self:center;padding-bottom:56px}
+.hero p{font-size:20px;line-height:1.45;margin-top:20px;max-width:30em}
+.pill{display:inline-block;margin-top:28px;background:var(--black);color:var(--lime);font-weight:700;padding:14px 22px;border-radius:14px}
+.hero .iap{font-size:16px;margin-top:12px}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;aspect-ratio:1.28;overflow:hidden}
+.phones img{width:100%;height:auto;display:block;border-radius:28px 28px 0 0}
+.phones img+img{margin-top:64px}
+.what{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-block:72px}
+.what h2{font-size:24px;margin-bottom:12px}
+.what p{color:var(--soft)}
+.own{background:var(--black);color:#f2f4f7}
+.own .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:72px}
+.own h2{font-size:clamp(30px,4.4vw,44px);color:var(--lime)}
+.own p{margin-top:18px;max-width:34em}
+.own a{color:var(--lime)}
+.own .crop{height:340px;overflow:hidden;border-radius:28px;border:1px solid #2a3038}
+.own img{display:block;width:100%;height:auto}
+.note{color:var(--soft);font-size:15px;padding-block:40px}
+.note p{max-width:46em}
+.note p+p{margin-top:12px}
+
+/* Privacidad */
+.head{padding-block:28px 48px}
+.head p{margin-top:16px;font-size:20px;line-height:1.45;max-width:36em}
+.head .date{font-size:16px}
+article{max-width:760px;margin:auto;padding:48px 20px 24px}
+article h2{font-size:26px;margin:48px 0 12px}
+article h2:first-child{margin-top:0}
+article h3{font-size:18px;margin:22px 0 4px;letter-spacing:0}
+article p+p{margin-top:12px}
+article ul{margin:12px 0;padding-left:1.2em}
+article li{margin-block:6px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--soft);font-weight:500}
+tbody th{width:32%}
+small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:20px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.mail{overflow-wrap:anywhere}
+
+@media(max-width:760px){
+.pill{font-size:16px;padding-inline:16px;letter-spacing:-.01em}
+.hero{grid-template-columns:minmax(0,1fr);gap:0;padding-top:16px}
+.hero .txt{padding-bottom:36px}
+.phones{gap:14px}
+.phones img{border-radius:20px 20px 0 0}
+.what{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:52px}
+.own .w{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
+thead{display:none}
+tr{display:block;padding-block:14px;border-bottom:1px solid var(--line)}
+th,td{display:block;border:0;padding:0}
+tbody th{width:auto;margin-bottom:4px}
+td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}
+}
